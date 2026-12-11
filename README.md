@@ -2,6 +2,22 @@
 
 A full-stack pharmaceutical supply chain and traceability platform. It covers the whole path of a medicine: manufacturer batches, warehouse and logistics operations, pharmacy retail, an online store for customers, and QR code verification to detect counterfeit products.
 
+## Demo
+
+▶️ **[Watch the demo video on YouTube](https://www.youtube.com/watch?v=vNgLsupw5IM)**
+
+A 7-minute walkthrough of the whole flow: one batch of Panadol goes from the factory, through a distribution hub and a pharmacy, to a customer who verifies the box with its QR code and secret code. The video then shows the system catching a copied code.
+
+| Time | Step |
+| --- | --- |
+| [0:14](https://www.youtube.com/watch?v=vNgLsupw5IM&t=14s) | The factory registers a new batch (QR per box, SSCC per carton) |
+| [0:59](https://www.youtube.com/watch?v=vNgLsupw5IM&t=59s) | Stock transfer from the factory to the HCMC hub, with inspection on receipt |
+| [2:26](https://www.youtube.com/watch?v=vNgLsupw5IM&t=146s) | Stock transfer from the hub to a pharmacy |
+| [3:34](https://www.youtube.com/watch?v=vNgLsupw5IM&t=214s) | A customer places an online order |
+| [4:07](https://www.youtube.com/watch?v=vNgLsupw5IM&t=247s) | The pharmacy packs the exact box, records the carrier and ships |
+| [4:53](https://www.youtube.com/watch?v=vNgLsupw5IM&t=293s) | Public verification: QR scan, secret code and the box's journey |
+| [5:58](https://www.youtube.com/watch?v=vNgLsupw5IM&t=358s) | Counterfeit detection when a code is checked too many times |
+
 ## Features
 
 - **Traceability and anti-counterfeiting:** batch, carton (SSCC) and box-level tracking, public QR verification with a risk score, fraud and anomaly alerts, and batch recalls.
